@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 靜態預設（英文）：供不執行 JS 的連結預覽（LinkedIn、Slack、Line）與搜尋引擎讀取；須與 resume-data.js 英文 meta 保持同步，載入後由 app.js 依語系覆寫 -->
+  <meta name="description" content="Backend engineer with 7 years of production experience building reliable, event-driven systems in Go on AWS and Kubernetes (EKS).">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chen-Lun Chen (Dominique) — Backend &amp; Platform Engineer Resume">
+  <meta property="og:description" content="Backend engineer with 7 years of production experience building reliable, event-driven systems in Go on AWS and Kubernetes (EKS).">
+  <meta name="twitter:card" content="summary">
+  <title>Chen-Lun Chen (Dominique) — Backend &amp; Platform Engineer Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="resume-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a id="skip-link" class="skip-link" href="#main-content"></a>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a id="brand-mark" class="brand-mark" href="#top"></a>
+      <nav id="site-nav" class="site-nav" aria-label=""></nav>
+      <div class="header-controls">
+        <button id="lang-toggle" class="theme-toggle lang-toggle" type="button" aria-label=""></button>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label=""></button>
+      </div>
+    </div>
+  </header>
+
+  <canvas id="particle-field" class="particle-field" aria-hidden="true"></canvas>
+  <button id="studio-open" class="studio-open" type="button" aria-controls="studio-inspector" aria-expanded="false">
+  </button>
+  <div id="studio-backdrop" class="studio-backdrop" hidden></div>
+  <aside id="studio-inspector" class="studio-inspector" aria-label="" aria-hidden="true" inert>
+    <div class="studio-header">
+      <div>
+        <span class="studio-eyebrow">PORTFOLIO CONTROLS</span>
+        <h2 class="studio-title">Studio Inspector</h2>
+      </div>
+      <button id="studio-close" class="studio-close" type="button" aria-label="">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </div>
+    <div class="studio-content">
+      <div id="style-switcher-bar" class="style-bar studio-control" role="region" aria-label=""></div>
+      <div id="layout-switcher-bar" class="style-bar studio-control" role="region" aria-label=""></div>
+      <div id="particle-switcher-bar" class="style-bar studio-control" role="region" aria-label=""></div>
+    </div>
+  </aside>
+
+  <main id="main-content" class="container page-main">
+    <div class="layout-rail">
+      <section id="top" class="hero-section" aria-labelledby="hero-name"></section>
+      <section id="highlights" class="grid-section" aria-labelledby="highlights-title"></section>
+    </div>
+
+    <div class="layout-main">
+      <section id="looking-for" class="looking-for-section" aria-labelledby="looking-for-title"></section>
+      <section id="role-fit" class="grid-section role-fit-section" aria-labelledby="role-fit-title"></section>
+      <section id="cases" class="grid-section" aria-labelledby="cases-title"></section>
+
+      <section id="career-suite" class="career-suite" aria-labelledby="experience-title">
+        <div id="section-layout-bar" class="style-bar section-layout-bar" role="region" aria-label=""></div>
+        <div class="career-grid">
+          <section id="experience" class="career-section" aria-labelledby="experience-title"></section>
+          <div class="career-aside">
+            <section id="skills" class="career-section" aria-labelledby="skills-title"></section>
+            <section id="education" class="career-section" aria-labelledby="education-title"></section>
+          </div>
+        </div>
+      </section>
+
+      <section id="qa" class="grid-section" aria-labelledby="qa-title"></section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>
