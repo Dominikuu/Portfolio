@@ -1,0 +1,3 @@
+# GitHub Pages 設定：以下檔案保留在 repo，但不發佈到網站
+exclude:
+  - AGENTS.md
